@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achievements · Vlad Morarescu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=12">
+<style>
+  .intro{padding:40px 0 56px}
+  .intro .kicker{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted)}
+  .intro h2{font-size:clamp(44px,8vw,96px);letter-spacing:-.05em;line-height:.95;margin-top:18px;text-wrap:balance}
+  .intro h2 span{color:var(--muted)}
+  .intro p{font-size:20px;line-height:1.5;color:var(--muted);max-width:620px;margin-top:24px;text-wrap:pretty}
+
+
+  /* Achievement */
+  .ach{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:48px;padding:72px 0;border-top:1px solid var(--line);align-items:start}
+  .ach .txt{position:sticky;top:110px}
+  .ach .n{font-size:clamp(64px,8vw,112px);letter-spacing:-.06em;line-height:.85;color:var(--line);transition:color .9s var(--ease)}
+  .ach.in .n{color:var(--c)}
+  .medal{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;padding:7px 12px 7px 8px;border-radius:99px;background:color-mix(in srgb,var(--c) 14%,transparent);color:color-mix(in srgb,var(--c) 70%,var(--ink))}
+  .medal svg{width:18px;height:18px}
+  .ach h3{font-size:clamp(26px,3vw,36px);letter-spacing:-1px;line-height:1.08;margin-top:16px;text-wrap:balance}
+  .ach p{font-size:16px;line-height:1.6;color:var(--muted);margin-top:12px;text-wrap:pretty}
+  .ach .link{display:inline-flex;margin-top:18px;font-size:14px;padding:9px 14px;border-radius:99px;background:var(--card);transition:transform .4s var(--ease)}
+  .ach .link:hover{transform:translateY(-2px)}
+
+  .pics{display:flex;gap:12px}
+  .pics figure{flex:var(--ar) 1 0;margin:0;border-radius:var(--r);overflow:hidden;background:var(--card);aspect-ratio:var(--ar)}
+  .pics img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform 1.1s var(--ease)}
+  .pics figure:hover img{transform:scale(1.03)}
+
+  .now{text-align:center;padding:96px 0 40px;border-top:1px solid var(--line)}
+  .now .kicker{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted)}
+  .now h2{font-size:clamp(32px,5vw,56px);letter-spacing:-.04em;line-height:1.05;max-width:820px;margin:16px auto 28px;text-wrap:balance}
+  .now .actions{justify-content:center}
+
+  @media (max-width:900px){
+    .ach{grid-template-columns:1fr;gap:28px;padding:56px 0}
+    .ach .txt{position:static}
+  }
+  @media (max-width:560px){
+    .pics{flex-direction:column}
+    .pics figure{flex:none;width:100%}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="id" href="./"><img class="mark avatar" src="assets/me.webp" alt="Vlad Morarescu" width="120" height="120" decoding="async"><div class="t">Vlad Morarescu<span>Achievements</span></div></a>
+    <div class="actions"><a class="pill" href="./">← Home</a><a class="pill" href="story.html">Story</a><button class="pill primary" data-email>Email</button></div>
+  </header>
+
+  <section class="intro rv">
+    <span class="kicker">Achievements</span>
+    <h2>Milestones <span>won.</span></h2>
+    <p>Hackathons, programs, partnerships and recognition earned with the DUTS team while building practical technology products.</p>
+  </section>
+
+  <article class="ach rv" style="--c:#d4a017">
+    <div class="txt">
+      <div class="n">01</div>
+      <span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5a3 3 0 0 0 3 4M16 5h3a3 3 0 0 1-3 4M12 12v4M9 20h6M10 16h4"/></svg>Winner</span>
+      <h3>Deeptech Gigahack</h3>
+      <p>The biggest hackathon in the Republic of Moldova.</p>
+    </div>
+    <div class="pics">
+      <figure style="--ar:1.333"><img src="assets/achievements/gigahack-1.webp" alt="Team DUTS holding the AgriFood Challenge winner board at Deeptech Gigahack" width="1280" height="960" loading="lazy" decoding="async" data-zoom></figure>
+      <figure style="--ar:.75"><img src="assets/achievements/gigahack-2.webp" alt="Three team members with the winner board under the Largest Hackathon in Moldova sign" width="960" height="1280" loading="lazy" decoding="async" data-zoom></figure>
+    </div>
+  </article>
+
+  <article class="ach rv" style="--c:#d4a017">
+    <div class="txt">
+      <div class="n">02</div>
+      <span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8v5a4 4 0 0 1-8 0z"/><path d="M8 5H5a3 3 0 0 0 3 4M16 5h3a3 3 0 0 1-3 4M12 12v4M9 20h6M10 16h4"/></svg>Winner</span>
+      <h3>Vision 360 Bootcamp</h3>
+      <p>Organized by Dreamups and Sigmoid.</p>
+    </div>
+    <div class="pics">
+      <figure style="--ar:1.5"><img src="assets/achievements/vision360.webp" alt="The winning team at Vision 360 Bootcamp with the award" width="1400" height="933" loading="lazy" decoding="async" data-zoom></figure>
+    </div>
+  </article>
+
+  <article class="ach rv" style="--c:#2f7fe0">
+    <div class="txt">
+      <div class="n">03</div>
+      <span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5M22 9v6"/></svg>Graduate</span>
+      <h3>Deeptech Academy</h3>
+      <p>Program by Technovator.</p>
+    </div>
+    <div class="pics">
+      <figure style="--ar:1.543"><img src="assets/achievements/academy.webp" alt="Deeptech Academy graduates with mentors" width="773" height="501" loading="lazy" decoding="async" data-zoom></figure>
+    </div>
+  </article>
+
+  <article class="ach rv" style="--c:#1fa64a">
+    <div class="txt">
+      <div class="n">04</div>
+      <span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-6 10 6z"/></svg>Partnership</span>
+      <h3>Co-worked with the Ministry of Internal Affairs</h3>
+      <p>Contributed to the Amiabil platform.</p>
+      <a class="link" href="work/amiabil.html">View Amiabil project →</a>
+    </div>
+    <div class="pics">
+      <figure style="--ar:1.498"><img src="assets/achievements/ministry.webp" alt="The team holding certificates at the Ministry of Internal Affairs" width="1400" height="935" loading="lazy" decoding="async" data-zoom></figure>
+    </div>
+  </article>
+
+  <article class="ach rv" style="--c:#8a94a6">
+    <div class="txt">
+      <div class="n">05</div>
+      <span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><path d="M8.5 10.2L5 3h4l3 6M15.5 10.2L19 3h-4l-3 6M10.5 14l1.5-1v4.5"/></svg>2nd place</span>
+      <h3>Ecologic Innovative Solutions</h3>
+      <p>Competition by UNDP.</p>
+    </div>
+    <div class="pics">
+      <figure style="--ar:1.781"><img src="assets/achievements/ecologic.webp" alt="Team member holding the second place diploma" width="1170" height="657" loading="lazy" decoding="async" data-zoom></figure>
+    </div>
+  </article>
+
+  <article class="ach rv" style="--c:#8a94a6">
+    <div class="txt">
+      <div class="n">06</div>
+      <span class="medal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="6"/><path d="M8.5 10.2L5 3h4l3 6M15.5 10.2L19 3h-4l-3 6M10.5 14l1.5-1v4.5"/></svg>2nd place</span>
+      <h3>DIGIEDUHACK</h3>
+      <p>Recognized for innovative education-focused solutions.</p>
+    </div>
+    <div class="pics">
+      <figure style="--ar:1.492"><img src="assets/achievements/digiedu-2.webp" alt="The DIGIEDUHACK team on stage" width="1170" height="784" loading="lazy" decoding="async" data-zoom></figure>
+      <figure style="--ar:1.444"><img src="assets/achievements/digiedu-1.webp" alt="Presenting the project in the DIGIEDUHACK hall" width="1170" height="810" loading="lazy" decoding="async" data-zoom></figure>
+    </div>
+  </article>
+
+  <section class="now rv">
+    <span class="kicker">Next</span>
+    <h2>Have a challenge worth building for?</h2>
+    <div class="actions"><a class="pill" href="./">See the work</a><button class="pill primary" data-email>Email me</button></div>
+  </section>
+
+  <footer class="foot"><span>© <span class="yr"></span> Vlad Morarescu</span><span><span id="clock"></span> in Chișinău</span></footer>
+</div>
+<script src="site.js?v=6"></script>
+</body>
+</html>
