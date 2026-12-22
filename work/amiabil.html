@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amiabil.md · Vlad Morarescu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=12">
+<style>
+  /* Amiabil: civic blue on a calm light page; the phones carry the colour */
+  .project{--p-bg:#eef3fb;--p-ink:#0d1b33;--p-muted:#55657f;--p-card:#ffffff;--p-accent:#2f6fd6;--p-line:rgba(13,27,51,.1);
+    --stage:#4f84d8;--tint:#e3ecf9;--band:#0d1b33;--band-ink:#eef3fb}
+  .project .pill{background:#fff}
+  .project .pill.primary{background:var(--p-accent);color:#fff}
+  .hero h1 span{color:var(--p-accent)}
+  .stage{background:#4f84d8;padding:0}
+  .stage img{width:100%;height:100%;object-fit:cover}
+  .status{display:inline-flex;align-items:center;gap:8px;font-size:13px;padding:7px 14px;border-radius:99px;background:#fff;margin-top:28px;color:var(--p-muted)}
+  .status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--p-accent)}
+  .goal{background:#fff;border:1px solid var(--p-line);box-shadow:0 24px 50px -36px rgba(13,27,51,.35)}
+  .goal .ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:#e6eefb}
+  .goal .ic svg{width:22px;height:22px;fill:none;stroke:var(--p-accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .goal .who{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--p-accent);margin-top:26px;display:block}
+  .goal h3{font-size:19px;margin-top:8px}
+  .ps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+  .ps > div{border-radius:var(--r);padding:clamp(28px,4vw,44px)}
+  .ps .pb{background:#fff;border:1px solid var(--p-line)}
+  .ps .sl{background:linear-gradient(160deg,#4f84d8,#2f5aa8);color:#fff}
+  .ps .kicker{display:inline-block;padding:5px 11px;border-radius:99px;font-size:11px}
+  .ps .pb .kicker{background:#fde8e8;color:#c0392b}
+  .ps .sl .kicker{background:rgba(255,255,255,.18);color:#fff}
+  .ps h2{font-size:clamp(26px,3vw,36px);letter-spacing:-.035em;line-height:1.1;margin-top:18px}
+  .ps p{margin-top:16px;line-height:1.65;color:var(--p-muted)}
+  .ps .sl p{color:rgba(255,255,255,.82)}
+  .flow{background:#fff;border:1px solid var(--p-line);border-radius:var(--r);padding:clamp(28px,4vw,48px);margin-top:32px}
+  .flow h2 .big{color:var(--p-accent)}
+  .stepper{position:relative;list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:44px}
+  .stepper::before,.stepper::after{content:"";position:absolute;left:22px;right:calc(100%/6 - 22px);top:21px;height:2px;background:#e3ebf7}
+  .stepper::after{background:var(--p-accent);right:auto;width:0;transition:width 2.2s var(--ease)}
+  .flow.in .stepper::after{width:calc(100% - 100%/6)}
+  .stepper li{position:relative;z-index:1}
+  .stepper .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#fff;border:2px solid #d6e2f5;color:var(--p-accent);font-size:15px;transition:background .5s var(--ease),border-color .5s var(--ease),color .5s var(--ease)}
+  .flow.in .stepper .n{background:var(--p-accent);border-color:var(--p-accent);color:#fff}
+  .flow.in .stepper li:nth-child(2) .n{transition-delay:.35s}.flow.in .stepper li:nth-child(3) .n{transition-delay:.7s}
+  .flow.in .stepper li:nth-child(4) .n{transition-delay:1.05s}.flow.in .stepper li:nth-child(5) .n{transition-delay:1.4s}.flow.in .stepper li:nth-child(6) .n{transition-delay:1.75s}
+  .stepper .t{font-size:15px;line-height:1.35;margin-top:16px;letter-spacing:-.01em}
+  .chap{margin-top:56px}
+  .chap .lbl{display:flex;align-items:baseline;gap:14px;margin-bottom:16px}
+  .chap .lbl span{font-size:13px;color:var(--p-accent)}
+  .chap .lbl h3{font-size:clamp(22px,2.6vw,28px);letter-spacing:-.03em}
+  .render{border-radius:var(--r);overflow:hidden;background:#4f84d8;box-shadow:0 40px 80px -50px rgba(13,27,51,.55)}
+  .render img{display:block;width:100%;height:auto;transition:transform 1.4s var(--ease)}
+  .render:hover img{transform:scale(1.015)}
+  .evo{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,56px);align-items:center;background:#0d1b33;color:#eef3fb;border-radius:var(--r);padding:clamp(28px,5vw,56px);margin-top:96px}
+  .evo .mono{width:clamp(110px,14vw,160px);aspect-ratio:1;border-radius:32px;display:grid;place-items:center;font-size:clamp(34px,4vw,46px);letter-spacing:-.04em;background:linear-gradient(150deg,#4f84d8,#2f5aa8);box-shadow:0 30px 60px -30px rgba(79,132,216,.8)}
+  .evo .kicker{color:#8fb0ff}
+  .evo h2{margin-top:12px;font-size:clamp(28px,3.4vw,42px);letter-spacing:-.04em}
+  .evo p{color:#a9b6cc;line-height:1.65;margin-top:14px;max-width:560px}
+  .evo .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .evo .chips span{font-size:13px;padding:7px 13px;border-radius:99px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:#eef3fb}
+  .short h2{color:var(--p-ink)}
+  .next{background:var(--p-ink);color:#fff}
+  .next .kicker{color:#8fb0ff}
+  @media (max-width:860px){.ps{grid-template-columns:1fr}.stepper{grid-template-columns:1fr 1fr;row-gap:28px}.stepper::before,.stepper::after{display:none}.evo{grid-template-columns:1fr}}
+  @media (max-width:520px){.stepper{grid-template-columns:1fr 1fr}.chap .lbl{flex-direction:column;gap:4px}.goals.four{grid-template-columns:1fr 1fr;gap:10px}.goal{padding:18px}.goal .who{margin-top:16px}.goal h3{font-size:16px}}
+</style>
+</head>
+<body class="project">
+<div class="wrap">
+  <header class="top">
+    <a class="id" href="../"><img class="mark avatar" src="../assets/me.webp" alt="Vlad Morarescu" width="120" height="120" decoding="async"><div class="t">Vlad Morarescu<span>Work</span></div></a>
+    <div class="actions"><a class="pill" href="../">← All work</a><button class="pill primary" data-email>Email</button></div>
+  </header>
+
+  <section class="hero split">
+    <div>
+      <span class="kicker">GovTech platform · Government-backed demo · 2025</span>
+      <h1>Amiabil<span>.md</span></h1>
+      <p class="lede">A government-backed digital platform for resolving minor car accidents without police involvement.</p>
+      <div class="meta"><span class="tagp">Product design</span><span class="tagp">Mobile flow</span><span class="tagp">Public sector</span></div>
+      <span class="status">From QR code to signed report, on two phones</span>
+    </div>
+    <div class="stage fill">
+      <img src="../assets/amiabil/scenes/hero.webp" alt="Amiabil lobby with a QR code and the signed accident report on two iPhones" width="1800" height="2250" fetchpriority="high" decoding="async" data-zoom>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="rv"><span class="kicker">Impact</span><h2 style="margin-top:14px">Who it helps.</h2></div>
+    <div class="goals four">
+      <div class="goal rv"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span class="who">Drivers</span><h3>Faster reporting, right at the scene</h3></div>
+      <div class="goal rv"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="who">Insurers</span><h3>Cleaner, validated case data</h3></div>
+      <div class="goal rv"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V10m4 10V10m4 10V10m4 10V10M3 10l9-6 9 6"/></svg></span><span class="who">Police</span><h3>Less operational pressure</h3></div>
+      <div class="goal rv"><span class="ic"><svg viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 14l2 2 4-4"/></svg></span><span class="who">The state</span><h3>Paperless workflows with EVO</h3></div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="ps">
+      <div class="pb rv"><span class="kicker">Problem</span><h2>Minor accident reporting is still slow, stressful and bureaucratic.</h2>
+        <p>Drivers may need police involvement, paper forms, repeated data entry and manual insurance communication. That means delays, mistakes and extra operational costs.</p></div>
+      <div class="sl rv"><span class="kicker">Solution</span><h2>A guided digital workflow, from accident to insurer.</h2>
+        <p>Instead of a long paper form and phone calls to insurers, both drivers are guided through a simple flow that collects and validates every required detail.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:0">
+    <div class="flow rv">
+      <span class="kicker">Flow</span>
+      <h2 style="margin-top:14px"><span class="big">50+</span> required inputs turned into <span class="big">6</span> clear steps.</h2>
+      <ol class="stepper">
+        <li><span class="n">1</span><div class="t">Qualification check</div></li>
+        <li><span class="n">2</span><div class="t">Participant identification</div></li>
+        <li><span class="n">3</span><div class="t">Vehicle and insurance details</div></li>
+        <li><span class="n">4</span><div class="t">Accident circumstances</div></li>
+        <li><span class="n">5</span><div class="t">Evidence, photos and location</div></li>
+        <li><span class="n">6</span><div class="t">Responsibility and insurer submission</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:24px">
+    <div class="rv"><span class="kicker">Key screens</span><h2 style="margin-top:14px">Inside the flow.</h2></div>
+    <div class="chap">
+      <div class="lbl rv"><span>01</span><h3>Start together</h3></div>
+      <figure class="render rv"><img src="../assets/amiabil/scenes/start.webp" alt="Lobby with a QR code and the join screen that scans it" width="2400" height="1350" loading="lazy" decoding="async" data-zoom></figure>
+    </div>
+    <div class="chap">
+      <div class="lbl rv"><span>02</span><h3>Describe what happened</h3></div>
+      <figure class="render rv"><img src="../assets/amiabil/scenes/report.webp" alt="Accident question and damage location screens" width="2400" height="1350" loading="lazy" decoding="async" data-zoom></figure>
+    </div>
+    <div class="chap">
+      <div class="lbl rv"><span>03</span><h3>Pay out and sign</h3></div>
+      <figure class="render rv"><img src="../assets/amiabil/scenes/finish.webp" alt="Payment details and signature screens" width="2400" height="1350" loading="lazy" decoding="async" data-zoom></figure>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:24px">
+    <div class="rv"><span class="kicker">Demo</span><h2 style="margin-top:14px">See it running.</h2></div>
+    <div class="video rv" style="margin-top:32px"><button class="yt" data-yt="RQE6iS958zM" data-title="Amiabil.md demo" aria-label="Play Amiabil.md demo video"><img src="../assets/amiabil/scenes/video.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span></button></div>
+  </section>
+
+  <section class="evo rv">
+    <div class="mono" aria-hidden="true">EVO</div>
+    <div><span class="kicker">With EVO</span><h2>Paperless and legally reliable.</h2>
+      <p>With future integration into EVO, Amiabil can use digital identity, verified documents and automated data exchange to make the process fully paperless and legally reliable.</p>
+      <div class="chips"><span>Digital identity</span><span>Verified documents</span><span>Automated data exchange</span></div></div>
+  </section>
+
+  <section class="short rv">
+    <span class="kicker">In short</span>
+    <h2>It turns minor accident reporting from a confusing paper procedure into a fast, guided, digital insurance workflow.</h2>
+  </section>
+
+  <a class="next" href="agrodata.html"><span><span class="kicker">Next project</span><div class="n">AgroData</div></span><span>→</span></a>
+  <footer class="foot"><span>© <span class="yr"></span> Vlad Morarescu</span><span><span id="clock"></span> in Chișinău</span></footer>
+</div>
+<script src="../site.js?v=6"></script>
+</body>
+</html>

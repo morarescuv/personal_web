@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logo Folio · Vlad Morarescu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=12">
+<style>
+  /* Logo Folio: gallery-white, the marks do the talking */
+  .project{--p-bg:#f2f2f0;--p-ink:#111;--p-muted:#77776f;--p-card:#e7e7e3;--p-accent:#111;--p-line:rgba(0,0,0,.1);
+    --stage:#e7e7e3;--shot:#e7e7e3;--tint:#fff;--band:#111;--band-ink:#f2f2f0}
+  .count{font-size:clamp(80px,12vw,150px);letter-spacing:-.06em;line-height:.8;color:transparent;-webkit-text-stroke:1px #111;margin-top:24px}
+  .stage .tagn{position:absolute;left:18px;bottom:16px;font-size:12px;padding:6px 10px;border-radius:99px;background:rgba(255,255,255,.85)}
+  .wall{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:32px}
+  .tile{position:relative;aspect-ratio:1;border-radius:var(--r);overflow:hidden;background:var(--p-card)}
+  .tile img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease),filter .6s var(--ease)}
+  .wall:hover .tile img{filter:grayscale(1) opacity(.6)}
+  .wall .tile:hover img{filter:none;transform:scale(1.04)}
+  .tile span{position:absolute;left:16px;bottom:14px;font-size:12px;padding:6px 10px;border-radius:99px;background:rgba(255,255,255,.85);opacity:0;transform:translateY(6px);transition:all .5s var(--ease)}
+  .tile:hover span{opacity:1;transform:none}
+  .tile.big{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}
+  .goal .tick{border:1px solid var(--p-line)}
+  .next{background:#111;color:#f2f2f0}
+  .next .kicker{color:#aaa}
+  @media (max-width:760px){.wall{grid-template-columns:1fr 1fr}.tile.big{grid-column:span 2;grid-row:auto;aspect-ratio:1}}
+</style>
+</head>
+<body class="project">
+<div class="wrap">
+  <header class="top">
+    <a class="id" href="../"><img class="mark avatar" src="../assets/me.webp" alt="Vlad Morarescu" width="120" height="120" decoding="async"><div class="t">Vlad Morarescu<span>Work</span></div></a>
+    <div class="actions"><a class="pill" href="../">← All work</a><button class="pill primary" data-email>Email</button></div>
+  </header>
+
+  <section class="hero split">
+    <div>
+      <span class="kicker">Branding · Logo collection · 2023</span>
+      <h1>Logo Folio</h1>
+      <p class="lede">A curated collection of logo marks, symbols and visual identity explorations created at DUTS.</p>
+      <div class="count" aria-hidden="true">06</div>
+    </div>
+    <div class="stage fill">
+      <img src="../assets/logo-folio/logo-01.webp" alt="Logo 01" width="1800" height="1800" fetchpriority="high" decoding="async" data-zoom>
+      <span class="tagn">01</span>
+    </div>
+  </section>
+
+  <section class="sec" style="border-top:0;padding-bottom:24px">
+    <div class="rv"><span class="kicker">Approach</span><h2 style="margin-top:14px">What every mark has to pass.</h2></div>
+    <div class="goals">
+      <div class="goal rv"><span class="tick"><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg></span><h3>Simple enough to draw from memory</h3></div>
+      <div class="goal rv"><span class="tick"><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg></span><h3>Distinct enough to own a category</h3></div>
+      <div class="goal rv"><span class="tick"><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg></span><h3>Clear at any size, from a favicon to a sign</h3></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="side rv"><h2>The collection.</h2><span class="pillx">Six marks</span></div>
+    <div class="wall rv">
+      <div class="tile big"><img src="../assets/logo-folio/logo-02.webp" alt="Logo 02" width="1800" height="1800" loading="lazy" decoding="async" data-zoom><span>02</span></div>
+      <div class="tile"><img src="../assets/logo-folio/logo-03.webp" alt="Logo 03" width="1800" height="1800" loading="lazy" decoding="async" data-zoom><span>03</span></div>
+      <div class="tile"><img src="../assets/logo-folio/logo-04.webp" alt="Logo 04" width="1800" height="1800" loading="lazy" decoding="async" data-zoom><span>04</span></div>
+      <div class="tile"><img src="../assets/logo-folio/logo-05.webp" alt="Logo 05" width="1800" height="1800" loading="lazy" decoding="async" data-zoom><span>05</span></div>
+      <div class="tile"><img src="../assets/logo-folio/logo-06.webp" alt="Logo 06" width="1800" height="1800" loading="lazy" decoding="async" data-zoom><span>06</span></div>
+      <div class="tile"><img src="../assets/logo-folio/logo-01.webp" alt="Logo 01" width="1800" height="1800" loading="lazy" decoding="async" data-zoom><span>01</span></div>
+    </div>
+  </section>
+
+  <section class="short rv">
+    <span class="kicker">In short</span>
+    <h2>Simple enough to draw from memory, distinct enough to own a category.</h2>
+  </section>
+
+  <a class="next" href="lore.html"><span><span class="kicker">Next project</span><div class="n">Lore</div></span><span>→</span></a>
+  <footer class="foot"><span>© <span class="yr"></span> Vlad Morarescu</span><span><span id="clock"></span> in Chișinău</span></footer>
+</div>
+<script src="../site.js?v=6"></script>
+</body>
+</html>

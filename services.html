@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services · Vlad Morarescu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=12">
+<style>
+  .intro{padding:40px 0 48px}
+  .intro h2{font-size:clamp(44px,8vw,96px);letter-spacing:-.05em;line-height:.95}
+  .intro h2 span{color:var(--muted)}
+  .intro p{font-size:20px;line-height:1.5;color:var(--muted);max-width:620px;margin-top:24px}
+
+  .svc{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  .s{position:relative;background:var(--card);border-radius:var(--r);padding:32px;min-height:300px;display:flex;flex-direction:column;overflow:hidden;
+    transition:transform .52s var(--ease),background-color .52s var(--ease),box-shadow .52s var(--ease)}
+  .s:hover{transform:translateY(-4px);background:var(--card-hover);box-shadow:0 12px 32px -12px rgba(0,0,0,.2)}
+  .s.core{background:var(--ink);color:var(--bg)}
+  .s.core:hover{background:var(--ink)}
+  .s .row{display:flex;justify-content:space-between;align-items:center}
+  .s .num{font-size:14px;color:var(--muted)}
+  .badge{font-size:12px;padding:6px 12px;border-radius:99px;background:var(--bg);color:var(--ink);display:inline-flex;align-items:center;gap:6px}
+  .badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ok)}
+  .s h3{font-size:clamp(30px,4vw,44px);letter-spacing:-.04em;line-height:1;margin-top:auto;padding-top:48px}
+  .s p{font-size:16px;line-height:1.55;color:var(--muted);margin-top:12px;max-width:420px}
+  .s.core p,.s.core .num{color:#9a9aa6}
+  .s .items{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+  .s .items span{font-size:13px;padding:7px 12px;border-radius:99px;border:1px solid var(--line)}
+  .s.core .items span{border-color:#34343c}
+  .s .glyph{position:absolute;right:-10px;top:40px;font-size:200px;line-height:1;letter-spacing:-.06em;opacity:.06;pointer-events:none;transition:transform 1s var(--ease)}
+  .s:hover .glyph{transform:translateX(-12px)}
+  .s .proof{font-size:13px;margin-top:18px;color:var(--muted)}
+  .s .proof a{text-decoration:underline;text-underline-offset:3px}
+
+  .how{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
+  .how div{border:1px solid var(--line);border-radius:20px;padding:22px}
+  .how .k{font-size:12px;color:var(--muted)}
+  .how .t{font-size:18px;margin:10px 0 6px;letter-spacing:-.3px}
+  .how p{font-size:14px;color:var(--muted);line-height:1.5}
+  .h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.03em;margin:80px 0 24px}
+  .cta{margin-top:12px;background:var(--card);border-radius:var(--r);padding:40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+  .cta h3{font-size:clamp(26px,3.4vw,36px);letter-spacing:-.03em}
+  @media (max-width:760px){.svc,.how{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="id" href="./"><img class="mark avatar" src="assets/me.webp" alt="Vlad Morarescu" width="120" height="120" decoding="async"><div class="t">Vlad Morarescu<span>Services</span></div></a>
+    <div class="actions"><a class="pill" href="./">← Home</a><a class="pill" href="story.html">Story</a><button class="pill primary" data-email>Email</button></div>
+  </header>
+
+  <section class="intro rv">
+    <h2>What I can build <span>for you.</span></h2>
+    <p>Four services, one person who designs, builds and measures. The first two are where I spend most of my time.</p>
+  </section>
+
+  <section class="svc">
+    <article class="s core rv">
+      <div class="glyph" aria-hidden="true">01</div>
+      <div class="row"><span class="num">01</span><span class="badge">Core</span></div>
+      <h3>Web &amp; Digital</h3>
+      <p>Websites, e-commerce, landing pages, redesigns and maintenance.</p>
+      <div class="items"><span>Websites</span><span>E-commerce</span><span>Landing pages</span><span>Redesigns</span><span>Maintenance</span></div>
+      <p class="proof">See it in <a href="work/risecall.html">RiseCall</a></p>
+    </article>
+    <article class="s core rv">
+      <div class="glyph" aria-hidden="true">02</div>
+      <div class="row"><span class="num">02</span><span class="badge">Core</span></div>
+      <h3>AI &amp; Automation</h3>
+      <p>AI receptionists, chatbots, workflow automation and CRM integrations.</p>
+      <div class="items"><span>AI receptionists</span><span>Chatbots</span><span>Workflow automation</span><span>CRM integrations</span></div>
+      <p class="proof">See it in <a href="work/risecall.html">RiseCall</a></p>
+    </article>
+    <article class="s rv">
+      <div class="glyph" aria-hidden="true">03</div>
+      <div class="row"><span class="num">03</span></div>
+      <h3>Design &amp; Branding</h3>
+      <p>Brand identity, UI/UX, social media creatives and presentations.</p>
+      <div class="items"><span>Brand identity</span><span>UI/UX</span><span>Social media creatives</span><span>Presentations</span></div>
+      <p class="proof">See it in <a href="work/acum.html">ACUM</a>, <a href="work/ferma-maxian.html">Ferma Maxian</a>, <a href="work/amiabil.html">Amiabil.md</a></p>
+    </article>
+    <article class="s rv">
+      <div class="glyph" aria-hidden="true">04</div>
+      <div class="row"><span class="num">04</span></div>
+      <h3>Data &amp; Analytics</h3>
+      <p>Business dashboards, reporting, Excel automation and data analysis.</p>
+      <div class="items"><span>Dashboards</span><span>Reporting</span><span>Excel automation</span><span>Data analysis</span></div>
+      <p class="proof">See it in <a href="work/plateful.html">Plateful</a>, <a href="work/agrodata.html">AgroData</a></p>
+    </article>
+  </section>
+
+  <h2 class="h2 rv">How a project runs</h2>
+  <div class="how rv">
+    <div><span class="k">01</span><div class="t">Call</div><p>A short call about what you want to build, improve or validate.</p></div>
+    <div><span class="k">02</span><div class="t">Plan</div><p>Scope, timeline and price, written down before any work starts.</p></div>
+    <div><span class="k">03</span><div class="t">Build</div><p>Design and development in short rounds you can review.</p></div>
+    <div><span class="k">04</span><div class="t">Launch</div><p>Go live, then measure and improve.</p></div>
+  </div>
+
+  <div class="cta rv">
+    <h3>Have something in mind?</h3>
+    <div class="actions"><button class="pill primary" data-email>Copy email</button><a class="pill" href="https://www.linkedin.com/in/vlad-morarescu-4a6086306/" target="_blank" rel="noopener">LinkedIn</a></div>
+  </div>
+
+  <footer class="foot"><span>© <span class="yr"></span> Vlad Morarescu</span><span><span class="status">Available for projects</span>, <span id="clock"></span> in Chișinău</span></footer>
+</div>
+<script src="site.js?v=6"></script>
+<script>try { document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch {}</script>
+</body>
+</html>

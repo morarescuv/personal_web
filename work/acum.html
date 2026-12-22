@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACUM Community · Vlad Morarescu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=12">
+<style>
+  /* ACUM: white paper, one strong red used as an accent, thin ellipses and arrows */
+  .project{--p-bg:#fbfaf9;--p-ink:#151214;--p-muted:#6f6a6c;--p-card:#f1eeec;--p-accent:#e10600;--p-line:rgba(21,18,20,.1);
+    --stage:#e10600;--tint:#fde8e7}
+  .red{color:var(--p-accent)}
+  .hero h1{text-transform:uppercase;font-style:italic;letter-spacing:-.02em}
+  .stage{aspect-ratio:1/1}
+  .stage > img{width:70%;border-radius:22px;filter:drop-shadow(0 30px 40px rgba(90,0,0,.35));animation:none}
+  .orbit{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+  .orbit ellipse{fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round}
+  .orbit .e1{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3s var(--ease) forwards}
+  .orbit .e2{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3.4s var(--ease) forwards .5s;opacity:.5}
+  .orbit g{transform-origin:310px 230px;animation:spin 40s linear infinite}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .cover-slide{border:0}
+  .slogan{font-size:clamp(40px,7vw,96px);line-height:1;letter-spacing:-.03em;text-transform:uppercase;color:var(--p-accent)}
+  .slogan span{display:block}
+  .slogan span:nth-child(2){padding-left:12%}
+  .slogan span:nth-child(3){padding-left:24%}
+  .goal{background:#fff}
+  .goal .tick{color:var(--p-accent)}
+  .goal .kicker{color:var(--p-accent)}
+  .duo .shot{padding:0;background:#151214}
+  .duo .shot img{width:100%;height:100%;object-fit:cover}
+  .mark-panel{background:#fff;border:1px solid var(--p-line);border-radius:var(--r);padding:40px}
+  .mark-panel .gallery{align-items:center;margin-top:12px}
+  .mark-panel .frame{background:transparent}
+  .photos .frame{background:var(--p-card)}
+  .photos .frame img{height:100%;object-fit:cover}
+  .photos .frame img{transition:transform 1.2s var(--ease)}
+  .photos .frame:hover img{transform:scale(1.02)}
+  .next{background:var(--p-accent);color:#fff}
+  .next .kicker{color:#ffd0ce}
+</style>
+</head>
+<body class="project">
+<div class="wrap">
+  <header class="top">
+    <a class="id" href="../"><img class="mark avatar" src="../assets/me.webp" alt="Vlad Morarescu" width="120" height="120" decoding="async"><div class="t">Vlad Morarescu<span>Work</span></div></a>
+    <div class="actions"><a class="pill" href="../">← All work</a><button class="pill primary" data-email>Email</button></div>
+  </header>
+
+  <section class="hero split">
+    <div>
+      <span class="kicker">Brand identity · Re-branding · 2023</span>
+      <h1><span class="red">ACUM</span><br>Community</h1>
+      <p class="lede">A bold, minimal identity system for a creative community built around one idea: now is the time to create.</p>
+      <div class="meta"><span class="tagp">Logo</span><span class="tagp">Visual system</span><span class="tagp">Motion</span><span class="tagp">Merchandise</span></div>
+    </div>
+    <div class="stage">
+      <img src="../assets/acum/artboard-2.webp" alt="ACUM Community logo" width="1800" height="1800" fetchpriority="high" decoding="async" data-zoom>
+      <svg class="orbit" viewBox="0 0 620 460" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <g>
+          <ellipse pathLength="1" class="e1" cx="310" cy="230" rx="290" ry="180" transform="rotate(-28 310 230)"/>
+          <ellipse pathLength="1" class="e2" cx="310" cy="230" rx="260" ry="210" transform="rotate(18 310 230)"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <figure class="cover-slide rv">
+    <img src="../assets/acum/hall.webp" alt="ACUM on a conference hall screen" width="1800" height="1284" decoding="async" data-zoom>
+  </figure>
+
+  <section class="sec" style="border-top:0">
+    <p class="kicker rv">"Vremea artiștilor e acum"</p>
+    <div class="slogan rv" style="margin-top:20px"><span>Vremea</span><span>artiștilor!</span><span>E acum! Mereu!</span></div>
+    <div class="goals">
+      <div class="goal rv"><span class="tick">01</span><span class="kicker">Concept</span><h3>A platform built around now.</h3><p>Typography and messaging communicate urgency and empowerment, positioning ACUM as a modern, expressive community for creators.</p></div>
+      <div class="goal rv"><span class="tick">02</span><span class="kicker">Visual system</span><h3>Fluid shapes, arrows and a strong red.</h3><p>The visual language symbolizes movement, energy and creative freedom, while staying minimal, bold and recognizable.</p></div>
+      <div class="goal rv"><span class="tick">03</span><span class="kicker">Scalability</span><h3>From screens to the street.</h3><p>Dynamic and scalable, so the community can grow from social media into events, merchandise, installations and campaigns.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="rv"><span class="kicker">In motion</span><h2 style="margin-top:14px">The identity moves.</h2></div>
+    <div class="duo">
+      <div class="shot r169 rv"><img src="../assets/acum/motion-1.webp" alt="ACUM motion presentation" width="1000" height="562" loading="lazy" decoding="async" data-zoom></div>
+      <div class="shot r169 rv"><img src="../assets/acum/motion-2.webp" alt="ACUM motion study" width="1000" height="562" loading="lazy" decoding="async" data-zoom></div>
+      <div class="shot r169 rv"><img src="../assets/acum/motion-3.webp" alt="ACUM motion study" width="1000" height="562" loading="lazy" decoding="async" data-zoom></div>
+      <div class="shot r169 rv"><img src="../assets/acum/motion-4.webp" alt="ACUM flash animation" width="1000" height="503" loading="lazy" decoding="async" data-zoom></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="mark-panel rv">
+      <span class="kicker">The mark</span>
+      <div class="frame" style="margin-top:16px"><img src="../assets/acum/artboard-1.webp" alt="ACUM Community logo" width="1800" height="1013" loading="lazy" decoding="async" data-zoom></div>
+      <div class="gallery">
+        <div class="frame"><img src="../assets/acum/asset-1.webp" alt="ACUM graphic asset" width="1800" height="2082" loading="lazy" decoding="async" data-zoom></div>
+        <div class="frame"><img src="../assets/acum/asset-2.webp" alt="ACUM graphic asset" width="1800" height="791" loading="lazy" decoding="async" data-zoom></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="rv"><span class="kicker">Applications</span><h2 style="margin-top:14px">Phones, stages, shirts and floors.</h2></div>
+    <div class="gallery photos">
+      <div class="frame full rv"><img src="../assets/acum/phone.webp" alt="ACUM on a phone" width="1800" height="1200" loading="lazy" decoding="async" data-zoom></div>
+      <div class="frame rv"><img src="../assets/acum/tshirt.webp" alt="ACUM T-shirt" width="1800" height="1350" loading="lazy" decoding="async" data-zoom></div>
+      <div class="frame rv"><img src="../assets/acum/tote.webp" alt="ACUM tote bag" width="1800" height="1350" loading="lazy" decoding="async" data-zoom></div>
+      <div class="frame full rv"><img src="../assets/acum/tape.webp" alt="ACUM floor tape" width="1800" height="1202" loading="lazy" decoding="async" data-zoom></div>
+      <div class="frame rv"><img src="../assets/acum/mockup-1.webp" alt="ACUM brand mockup" width="1800" height="1440" loading="lazy" decoding="async" data-zoom></div>
+      <div class="frame rv"><img src="../assets/acum/mockup-2.webp" alt="ACUM brand mockup" width="1800" height="1200" loading="lazy" decoding="async" data-zoom></div>
+    </div>
+  </section>
+
+  <a class="next" href="ferma-maxian.html"><span><span class="kicker">Next project</span><div class="n">Ferma Maxian</div></span><span>→</span></a>
+  <footer class="foot"><span>© <span class="yr"></span> Vlad Morarescu</span><span><span id="clock"></span> in Chișinău</span></footer>
+</div>
+<script src="../site.js?v=6"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lore · Vlad Morarescu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=12">
+<style>
+  /* Lore: midnight navy, one white seal, Telegram blue for signal */
+  .project{--p-bg:#04070f;--p-ink:#eef1f6;--p-muted:#8a93a6;--p-card:#0b1222;--p-accent:#2aabee;--p-line:rgba(255,255,255,.1);
+    --stage:#020409;--tint:#0b1222;--band:#eef1f6;--band-ink:#04070f}
+  body.project{background:radial-gradient(120% 80% at 100% 0%,#0a1a3a 0%,transparent 55%),radial-gradient(90% 70% at 0% 100%,#071530 0%,transparent 60%),var(--p-bg);background-attachment:fixed}
+  .top .mark{background:#eef1f6;color:#04070f}
+  .pill{background:rgba(255,255,255,.08);color:var(--p-ink)}
+  .pill.primary{background:#eef1f6;color:#04070f}
+  .stage{background:radial-gradient(60% 60% at 50% 50%,#000 0%,#020409 60%,#061024 100%);display:grid;place-items:center}
+  .stage img{width:78%;height:auto;object-fit:contain;animation:breathe 7s ease-in-out infinite}
+  @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+  .live{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--p-muted);margin-top:28px}
+  .live i{width:8px;height:8px;border-radius:50%;background:var(--p-accent);box-shadow:0 0 0 0 rgba(42,171,238,.6);animation:ping 2s infinite}
+  @keyframes ping{70%{box-shadow:0 0 0 10px rgba(42,171,238,0)}100%{box-shadow:0 0 0 0 rgba(42,171,238,0)}}
+  .cover-slide{background:#020409;border:1px solid var(--p-line)}
+  .goal{background:var(--p-card);border:1px solid var(--p-line)}
+  .goal p{color:var(--p-muted)}
+  .goal .tick{border:1px solid var(--p-line)}
+  .goal .tick path{stroke:var(--p-accent)}
+  .slide{border-color:var(--p-line);background:#020409}
+  .fmt{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--p-accent)}
+  .next{background:#eef1f6;color:#04070f}
+  .next .kicker{color:#5b6478}
+  .foot{color:var(--p-muted)}
+  @media (prefers-reduced-motion:reduce){.stage img,.live i{animation:none}}
+</style>
+</head>
+<body class="project">
+<div class="wrap">
+  <header class="top">
+    <a class="id" href="../"><img class="mark avatar" src="../assets/me.webp" alt="Vlad Morarescu" width="120" height="120" decoding="async"><div class="t">Vlad Morarescu<span>Work</span></div></a>
+    <div class="actions"><a class="pill" href="../">← All work</a><button class="pill primary" data-email>Email</button></div>
+  </header>
+
+  <section class="hero split">
+    <div>
+      <span class="kicker">Branding · Telegram channel · 2026</span>
+      <h1>Lore</h1>
+      <p class="lede">A logo and channel design for Lore, a Telegram channel that reports on crypto: news, data breaches and market alerts.</p>
+      <div class="meta"><span class="tagp">Logo</span><span class="tagp">Channel design</span><span class="tagp">Post templates</span><span class="tagp">Notifications</span></div>
+      <div class="live"><i></i>t.me/LORE</div>
+    </div>
+    <div class="stage fill">
+      <img src="../assets/lore/mark.webp" alt="The Lore mark: a white scalloped seal with a bold L in the centre" width="900" height="900" fetchpriority="high" decoding="async" data-zoom>
+    </div>
+  </section>
+
+  <div class="cover-slide rv"><img src="../assets/lore/logo.webp" alt="Lore logo design slide" width="1843" height="1034" loading="lazy" decoding="async" data-zoom></div>
+
+  <section class="sec" style="border-top:0;padding-bottom:24px">
+    <div class="rv"><span class="kicker">Anatomy</span><h2 style="margin-top:14px">A seal, minted for a channel about coins.</h2></div>
+    <div class="goals">
+      <div class="goal rv"><span class="tick"><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg></span><h3>A bold L at the centre</h3><p>Stamped like an emblem, the way a coin carries its issuer's mark.</p></div>
+      <div class="goal rv"><span class="tick"><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg></span><h3>A scalloped, coin-like edge</h3><p>Wavy, notched edges recall a minted coin and the tokens the channel covers.</p></div>
+      <div class="goal rv"><span class="tick"><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg></span><h3>One colour, any size</h3><p>White on black holds up as a round Telegram avatar and as a tiny notification icon.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="side rv"><h2>The system.</h2><span class="pillx">Logo and channel</span></div>
+    <div class="slides">
+      <div class="slide rv"><img src="../assets/lore/anatomy.webp" alt="Anatomy of the Lore logo" width="2000" height="1114" loading="lazy" decoding="async" data-zoom></div>
+      <div class="slide rv"><img src="../assets/lore/channel.webp" alt="Lore Telegram channel preview, a news post and a lock screen alert" width="2000" height="1123" loading="lazy" decoding="async" data-zoom></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="rv"><span class="kicker">In the channel</span><h2 style="margin-top:14px">Three places the mark has to work.</h2></div>
+    <div class="goals">
+      <div class="goal rv"><span class="fmt">01 · Channel preview</span><h3 style="margin-top:14px">The profile</h3><p>The seal fills the round avatar on a dark channel page.</p></div>
+      <div class="goal rv"><span class="fmt">02 · News</span><h3 style="margin-top:14px">The post</h3><p>Each story gets a dark cover with a big headline, an outline icon and the t.me/LORE signature.</p></div>
+      <div class="goal rv"><span class="fmt">03 · Alerts</span><h3 style="margin-top:14px">The notification</h3><p>On the lock screen the mark is a small icon, so the headline does the work.</p></div>
+    </div>
+  </section>
+
+  <section class="short rv">
+    <span class="kicker">In short</span>
+    <h2>A seal you can read at avatar size, for a channel about coins.</h2>
+  </section>
+
+  <a class="next" href="acum.html"><span><span class="kicker">Next project</span><div class="n">ACUM Community</div></span><span>→</span></a>
+  <footer class="foot"><span>© <span class="yr"></span> Vlad Morarescu</span><span><span id="clock"></span> in Chișinău</span></footer>
+</div>
+<script src="../site.js?v=6"></script>
+</body>
+</html>

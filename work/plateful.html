@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plateful · Vlad Morarescu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=12">
+<style>
+  /* Plateful: warm cream, deep-to-bright green */
+  .project{--p-bg:#f7f3ea;--p-ink:#0f2a1a;--p-muted:#5f6b62;--p-card:#fffdf8;--p-accent:#13a83a;--p-line:rgba(15,42,26,.1);
+    --tint:#e3f3e3;--band:#0f3d22;--band-ink:#f7f3ea}
+  .grad{background:linear-gradient(90deg,#0b3a1c 0%,#0f7a2e 55%,#20c33c 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero h1{font-size:clamp(64px,13vw,168px)}
+  .status-pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;padding:7px 14px;border-radius:99px;background:#e3f3e3;color:#0f5a25}
+  .status-pill::before{content:"";width:7px;height:7px;border-radius:50%;background:#20c33c;animation:pulse 1.6s infinite}
+  .cover-slide{margin-top:8px;background:#fff}
+  .goal .big{color:var(--p-ink)}
+  .goal .big small{font-size:.45em;letter-spacing:-.02em;color:var(--p-muted)}
+  .goal .src{font-size:12px;color:var(--p-muted);margin-top:auto}
+  .band .tagx{display:inline-block;padding:5px 10px;border-radius:99px;font-size:11px;letter-spacing:1.4px;text-transform:uppercase}
+  .band .prob .tagx{background:#fbe4e2;color:#a3261b}
+  .band .sol .tagx{background:#e3f3e3;color:#0f6a2a}
+  .goal .tick{background:#0f3d22;color:#e3f3e3}
+  .next{background:#0f3d22;color:#f7f3ea}
+  .next .kicker{color:#9fc7a9}
+</style>
+</head>
+<body class="project">
+<div class="wrap">
+  <header class="top">
+    <a class="id" href="../"><img class="mark avatar" src="../assets/me.webp" alt="Vlad Morarescu" width="120" height="120" decoding="async"><div class="t">Vlad Morarescu<span>Work</span></div></a>
+    <div class="actions"><a class="pill" href="../">← All work</a><button class="pill primary" data-email>Email</button></div>
+  </header>
+
+  <section class="hero">
+    <span class="status-pill">Current MVP · in testing</span>
+    <h1 class="grad">Plateful</h1>
+    <p class="lede">An analytics platform for HoReCa businesses that turns POS data into predictive insights: accurate sales forecasts, less waste, and smoother operations.</p>
+    <div class="meta"><span class="tagp">HoReCa analytics</span><span class="tagp">Product design</span><span class="tagp">Web platform</span></div>
+  </section>
+
+  <figure class="cover-slide rv">
+    <img src="../assets/plateful/dashboard.webp" alt="Plateful dashboard" width="1800" height="1013" fetchpriority="high" decoding="async" data-zoom>
+  </figure>
+
+  <section class="sec" style="border-top:0">
+    <div class="rv"><span class="kicker">Why it matters</span><h2 style="margin-top:14px">The size of the problem.</h2></div>
+    <div class="goals">
+      <div class="goal rv"><div class="big">46,000<small> tons</small></div><h3>of food wasted by businesses in Moldova in 2025</h3></div>
+      <div class="goal rv"><div class="big">3.8<small> tons</small></div><h3>wasted by a single enterprise every year</h3></div>
+      <div class="goal rv"><div class="big">23<small> kg</small></div><h3>wasted per person every year</h3></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="band text rv">
+      <div class="prob"><span class="tagx">Problem</span><h2>Every unsold product thrown away means lost money and wasted resources.</h2>
+        <p>HoReCa owners often react too late: stock expires, demand changes, products remain unsold, and daily decisions are made without enough predictive context.</p></div>
+      <div class="sol"><span class="tagx">Solution</span><h2>A proactive tool for forecasting, decisions and operations.</h2>
+        <p>Plateful connects with POS data, turns raw sales activity into useful business insights, forecasts performance, and recommends better inventory and operational decisions.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="rv"><span class="kicker">Demo</span><h2 style="margin-top:14px">See it running.</h2></div>
+    <div class="video rv" style="margin-top:32px"><button class="yt" data-yt="FU_9Ury6p04" data-title="Plateful demo" aria-label="Play Plateful demo video"><img src="https://i.ytimg.com/vi/FU_9Ury6p04/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span></button></div>
+  </section>
+
+  <section class="sec">
+    <div class="rv"><span class="kicker">From the pitch</span><h2 style="margin-top:14px">From raw sales to the next right decision.</h2></div>
+    <div class="slides">
+      <div class="slide rv"><img src="../assets/plateful/workflow.webp" alt="Workflow: connect with POS terminal, turn raw data into insights, forecast, recommend, manage proactively" width="1800" height="1013" loading="lazy" decoding="async" data-zoom></div>
+      <div class="slide rv"><img src="../assets/plateful/win-win.webp" alt="Win and win: business and environment" width="1800" height="1013" loading="lazy" decoding="async" data-zoom></div>
+      <div class="slide rv"><img src="../assets/plateful/food-waste-total.webp" alt="46,000 tons of food wasted by Moldovan businesses in 2025" width="1800" height="1013" loading="lazy" decoding="async" data-zoom></div>
+      <div class="slide rv"><img src="../assets/plateful/food-waste-metrics.webp" alt="23 kg wasted per person and 3.8 tons per enterprise annually" width="1800" height="1013" loading="lazy" decoding="async" data-zoom></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="rv"><span class="kicker">What it does</span><h2 style="margin-top:14px">Six things, one platform.</h2></div>
+    <div class="goals">
+      <div class="goal rv"><span class="tick">01</span><h3>POS data connection</h3></div>
+      <div class="goal rv"><span class="tick">02</span><h3>Sales forecasting</h3></div>
+      <div class="goal rv"><span class="tick">03</span><h3>Waste reduction insights</h3></div>
+      <div class="goal rv"><span class="tick">04</span><h3>Recommended decisions</h3></div>
+      <div class="goal rv"><span class="tick">05</span><h3>Inventory optimization</h3></div>
+      <div class="goal rv"><span class="tick">06</span><h3>Proactive business management</h3></div>
+    </div>
+  </section>
+
+  <section class="short rv">
+    <span class="kicker">In short</span>
+    <h2>Plateful tells a kitchen what to buy <span class="grad">before it becomes waste.</span></h2>
+  </section>
+
+  <a class="next" href="amiabil.html"><span><span class="kicker">Next project</span><div class="n">Amiabil.md</div></span><span>→</span></a>
+  <footer class="foot"><span>© <span class="yr"></span> Vlad Morarescu</span><span><span id="clock"></span> in Chișinău</span></footer>
+</div>
+<script src="../site.js?v=6"></script>
+</body>
+</html>

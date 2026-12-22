@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RiseCall · Vlad Morarescu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=12">
+<style>
+  /* RiseCall in the portfolio's own style: light grey, ink, cards; the site's screenshots carry the brand */
+  .project{--p-bg:#f7f7f8;--p-ink:#141418;--p-muted:#6e6e78;--p-card:#e9e9ec;--p-accent:#141418;--p-line:#dcdce2}
+  .hero h1{font-size:clamp(64px,12vw,152px)}
+  .live{display:inline-flex;align-items:center;gap:8px;font-size:13px;padding:7px 14px;border-radius:99px;background:var(--p-card)}
+  .live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok);animation:pulse 2s infinite}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+  .facts div{background:var(--p-card);border-radius:20px;padding:20px}
+  .facts .k{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--p-muted)}
+  .facts .v{font-size:18px;margin-top:8px;letter-spacing:-.3px}
+  .chap{padding-top:64px}
+  .chap:first-of-type{padding-top:40px}
+  .render{border-radius:var(--r);overflow:hidden;background:#04060c;box-shadow:0 40px 80px -50px rgba(8,17,42,.6)}
+  .render img{display:block;width:100%;height:auto;transition:transform 1.4s var(--ease)}
+  .render:hover img{transform:scale(1.015)}
+  .note{display:grid;grid-template-columns:220px 1fr;gap:32px;margin-top:24px;align-items:start}
+  .note .n{font-size:13px;color:var(--p-muted)}
+  .note h3{font-size:clamp(24px,3vw,32px);letter-spacing:-.03em;line-height:1.1}
+  .note p{font-size:17px;line-height:1.6;color:var(--p-muted);margin-top:10px;max-width:640px}
+  .gets{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 32px;margin-top:40px}
+  .gets h3{font-size:18px;letter-spacing:-.3px;padding-top:16px;border-top:1px solid var(--p-ink)}
+  .gets p{font-size:15px;margin-top:8px}
+  .stack{font-size:15px;color:var(--p-muted);margin-top:40px;padding:20px 24px;border-radius:16px;background:var(--p-card)}
+  .deliver{margin-top:96px;padding:clamp(28px,5vw,64px);border-radius:var(--r);color:#eef1f6;background:radial-gradient(70% 90% at 85% 0%,#12285a 0%,#08112a 45%,#04060c 80%)}
+  .deliver .kicker{color:#8a93a6}
+  .dhead{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:end}
+  .dhead h2{margin-top:14px;font-size:clamp(32px,4.4vw,56px);letter-spacing:-.045em;line-height:1.02}
+  .dhead p{color:#8a93a6;font-size:17px;line-height:1.6;max-width:380px;justify-self:end}
+  .dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:48px}
+  .dcard{padding:24px;border-radius:20px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);transition:background .5s var(--ease),border-color .5s var(--ease),transform .6s var(--ease)}
+  .dcard:hover{background:rgba(255,255,255,.06);border-color:rgba(120,160,255,.3);transform:translateY(-3px)}
+  .dtop{display:flex;justify-content:space-between;align-items:center}
+  .dtop svg{width:40px;height:40px;padding:9px;border-radius:12px;background:rgba(110,150,255,.12);fill:none;stroke:#8fb0ff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .dtop span{font-size:13px;color:#5b6478}
+  .dcard h3{font-size:19px;letter-spacing:-.02em;margin-top:28px}
+  .dcard p{font-size:15px;line-height:1.6;color:#8a93a6;margin-top:8px}
+  .dstack{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:28px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08)}
+  .dstack .lbl{font-size:13px;color:#8a93a6;margin-right:8px}
+  .chip{font-size:13px;padding:7px 13px;border-radius:99px;border:1px solid rgba(255,255,255,.14);color:#dfe5f0}
+  @media (max-width:860px){.dhead{grid-template-columns:1fr}.dhead p{justify-self:start}.dgrid{grid-template-columns:1fr}}
+  .next{background:var(--p-ink);color:var(--p-bg)}
+  .next .kicker{color:#9a9aa2}
+  @media (max-width:860px){.facts{grid-template-columns:1fr 1fr}.note{grid-template-columns:1fr;gap:8px}.gets{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="project">
+<div class="wrap">
+  <header class="top">
+    <a class="id" href="../"><img class="mark avatar" src="../assets/me.webp" alt="Vlad Morarescu" width="120" height="120" decoding="async"><div class="t">Vlad Morarescu<span>Work</span></div></a>
+    <div class="actions"><a class="pill" href="../">← All work</a><a class="pill primary" href="https://risecall.co/" target="_blank" rel="noopener">risecall.co ↗</a></div>
+  </header>
+
+  <section class="hero">
+    <span class="live">Live at risecall.co</span>
+    <h1>RiseCall</h1>
+    <p class="lede">They sell AI receptionists. You can't photograph one. So we built a site you can watch it work in.</p>
+    <div class="facts rv">
+      <div><div class="k">Client</div><div class="v">RiseCall, AI SaaS</div></div>
+      <div><div class="k">Year</div><div class="v">2026</div></div>
+      <div><div class="k">Role</div><div class="v">Design and build</div></div>
+      <div><div class="k">Stack</div><div class="v">Next.js, Tailwind</div></div>
+    </div>
+  </section>
+
+  <section class="chap">
+    <figure class="render rv"><img src="../assets/risecall/scenes/hero.webp" alt="RiseCall homepage on a MacBook Pro and an iPhone" width="2400" height="1350" fetchpriority="high" decoding="async" data-zoom></figure>
+    <div class="note rv">
+      <span class="n">01 · Hero</span>
+      <div><h3>Say it in one screen.</h3><p>What it does, who it's for and when it works, before a single scroll: one sentence, two buttons. The sound wave underneath is drawn in the browser, so the product feels alive without a single stock photo or video.</p></div>
+    </div>
+  </section>
+
+  <section class="chap">
+    <figure class="render rv"><img src="../assets/risecall/scenes/features.webp" alt="RiseCall features section on a MacBook Pro" width="2400" height="1350" loading="lazy" decoding="async" data-zoom></figure>
+    <div class="note rv">
+      <span class="n">02 · Features</span>
+      <div><h3>Show, never claim.</h3><p>A voice agent is invisible, so each card draws it as interface: a live transcript, a calendar giving up a slot, a routing rule sending an emergency to a doctor. Visitors see the service working instead of reading bullet points about it.</p></div>
+    </div>
+  </section>
+
+  <section class="chap">
+    <figure class="render rv"><img src="../assets/risecall/scenes/usecases.webp" alt="RiseCall use cases on a MacBook Pro and an iPhone" width="2400" height="1350" loading="lazy" decoding="async" data-zoom></figure>
+    <div class="note rv">
+      <span class="n">03 · Use cases</span>
+      <div><h3>One practice at a time.</h3><p>Four industries, one switcher. Pick dental, medical, dermatology or real estate and both the copy and the dashboard beside it change, so every visitor reads a sentence written for their own front desk.</p></div>
+    </div>
+  </section>
+
+  <section class="chap">
+    <figure class="render rv"><img src="../assets/risecall/scenes/phones.webp" alt="How it works, Why RiseCall and FAQ on three iPhones" width="2400" height="1350" loading="lazy" decoding="async" data-zoom></figure>
+    <div class="note rv">
+      <span class="n">04 · On a phone</span>
+      <div><h3>Built for the thumb first.</h3><p>How it works, the objections and the FAQ do the selling, so they were designed on a phone screen before a desktop one: one column, short lines, nothing hidden behind a hover. A timeline that draws as you scroll answers the setup question in ten seconds.</p></div>
+    </div>
+  </section>
+
+  <section class="chap">
+    <figure class="render rv"><img src="../assets/risecall/scenes/results.webp" alt="RiseCall results and testimonials on a MacBook Pro" width="2400" height="1350" loading="lazy" decoding="async" data-zoom></figure>
+    <div class="note rv">
+      <span class="n">05 · Results</span>
+      <div><h3>Proof where it counts.</h3><p>Names, roles and three numbers, placed in the last stretch before the button, where hesitation peaks.</p></div>
+    </div>
+  </section>
+
+  <section class="chap">
+    <figure class="render rv"><img src="../assets/risecall/scenes/contact.webp" alt="RiseCall closing call to action on a MacBook Pro" width="2400" height="1350" loading="lazy" decoding="async" data-zoom></figure>
+    <div class="note rv">
+      <span class="n">06 · Close</span>
+      <div><h3>One road out.</h3><p>Nav, hero and close all lead to the same Book a Demo link, straight into the founder's calendar. Nothing competes with it.</p></div>
+    </div>
+  </section>
+
+  <section class="deliver rv">
+    <div class="dhead">
+      <div><span class="kicker">Delivery</span><h2>What the client actually gets.</h2></div>
+      <p>No spec list. The six things RiseCall would notice if any of them were missing.</p>
+    </div>
+    <div class="dgrid">
+        <div class="dcard"><div class="dtop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span>01</span></div><h3>It opens immediately</h3><p>Words and layout arrive first, images fill in behind them. Nobody waits on a spinner, nobody leaves.</p></div>
+        <div class="dcard"><div class="dtop"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg><span>02</span></div><h3>It behaves on a phone</h3><p>Drawn on a phone screen before a desktop one, because that is where the callers already are.</p></div>
+        <div class="dcard"><div class="dtop"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg><span>03</span></div><h3>Google can read it</h3><p>The questions and answers are marked up properly, so search can surface them straight in the results.</p></div>
+        <div class="dcard"><div class="dtop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3.2-3.2a4.5 4.5 0 0 0-6.4-6.4L12 5.6"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3.2 3.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg><span>04</span></div><h3>Shared links look like the brand</h3><p>Paste the address into WhatsApp, a mail or a DM and a proper preview card shows up, not a naked URL.</p></div>
+        <div class="dcard"><div class="dtop"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M5 8.5h14M12 8.5v5.5m0 0-3.5 7m3.5-7 3.5 7"/></svg><span>05</span></div><h3>Everyone can use it</h3><p>Readable contrast, full keyboard support, and the animation calms down for anyone who prefers less motion.</p></div>
+        <div class="dcard"><div class="dtop"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg><span>06</span></div><h3>It grows without a redesign</h3><p>A new industry, testimonial or question is a text change, not a rebuild and not another invoice.</p></div>
+    </div>
+    <div class="dstack"><span class="lbl">Under the hood</span><span class="chip">Next.js</span><span class="chip">Tailwind</span><span class="chip">Self-hosted type</span><span class="chip">Visuals drawn in the browser</span><span class="chip">No page builder</span><span class="chip">No template</span></div>
+  </section>
+
+  <section class="short rv">
+    <span class="kicker">In short</span>
+    <h2>The site takes the first sales call, and hands over a visitor who is already convinced.</h2>
+  </section>
+
+  <a class="next" href="plateful.html"><span><span class="kicker">Next project</span><div class="n">Plateful</div></span><span>→</span></a>
+  <footer class="foot"><span>© <span class="yr"></span> Vlad Morarescu</span><span><span id="clock"></span> in Chișinău</span></footer>
+</div>
+<script src="../site.js?v=6"></script>
+</body>
+</html>

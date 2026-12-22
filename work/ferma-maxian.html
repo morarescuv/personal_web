@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferma Maxian · Vlad Morarescu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=12">
+<style>
+  /* Ferma Maxian: blush paper, deep maroon ink, olive green, engraved feel */
+  .project{--p-bg:#fdf4f5;--p-ink:#6e0c0c;--p-muted:#8f5a5a;--p-card:#f7e6e8;--p-accent:#5f8a23;--p-line:rgba(110,12,12,.18);
+    --stage:#6e0c0c;--shot:#fff;--shot-2:#f7e6e8;--tint:#eef3e4;--band:#6e0c0c;--band-ink:#fdf4f5}
+  body{background-image:repeating-linear-gradient(0deg,rgba(110,12,12,.025) 0 1px,transparent 1px 6px)}
+  .label{display:block;margin:22px 0 24px;padding:18px 0 16px;border-top:3px double var(--p-ink);border-bottom:3px double var(--p-ink);text-align:center}
+  .label .est{display:flex;align-items:center;justify-content:center;gap:14px;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--p-accent)}
+  .label .est::before,.label .est::after{content:"";height:1px;width:48px;background:currentColor;opacity:.6}
+  .hero.split .label h1{margin:10px 0 6px;font-size:clamp(44px,6.2vw,84px);white-space:nowrap}
+  .olive{color:var(--p-accent)}
+  .hero .kicker,.sec .kicker{color:var(--p-accent)}
+  .stage{box-shadow:6px 6px 0 var(--p-ink);border:2px solid var(--p-ink)}
+  .stamp{position:absolute;right:18px;top:18px;z-index:1;display:grid;place-items:center;width:104px;height:104px;border-radius:50%;border:2px dashed #fdf4f5;color:#fdf4f5;font-size:12px;line-height:1.3;text-align:center;transform:rotate(-12deg);animation:wob 6s ease-in-out infinite alternate;background:rgba(110,12,12,.35)}
+  @keyframes wob{to{transform:rotate(-4deg)}}
+  .cover-slide{border:2px solid var(--p-ink);box-shadow:6px 6px 0 var(--p-ink)}
+  .sec{border-top:1px dashed var(--p-line)}
+  .goal{background:var(--p-bg);border:2px solid var(--p-ink);border-radius:18px;box-shadow:6px 6px 0 var(--p-ink);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+  .goal:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--p-ink)}
+  .goal .num{font-size:40px;letter-spacing:-.04em;color:var(--p-accent);line-height:1}
+  .goal h3{font-size:20px}
+  .band .kicker{color:#c9dca8;opacity:1}
+  .band.logo{grid-template-columns:1fr 1fr;padding:0;overflow:hidden;gap:0;align-items:stretch}
+  .band.logo > div{padding:56px;align-self:center}
+  .band.logo > img{width:100%;height:100%;min-height:540px;object-fit:cover;border-radius:0;background:#fff}
+  @media (max-width:860px){.band.logo{grid-template-columns:1fr}.band.logo > div{padding:36px}.band.logo > img{min-height:260px}}
+  .shot{border:2px solid var(--p-ink)}
+  .duo .shot.bleed{padding:0;background:#fff}
+  .duo .shot.bleed img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+  .duo .shot.bleed:hover img{transform:scale(1.04)}
+  .duo .shot.fit img{object-fit:contain;padding:4% 0}
+  .duo .shot.fit:hover img{transform:scale(1.02)}
+  .slide{border:2px solid var(--p-ink);box-shadow:6px 6px 0 var(--p-ink)}
+  .side .pillx{border:1px solid var(--p-line)}
+  .next{background:var(--p-ink);color:var(--p-bg)}
+  .next .kicker{color:#e9c7c7}
+</style>
+</head>
+<body class="project">
+<div class="wrap">
+  <header class="top">
+    <a class="id" href="../"><img class="mark avatar" src="../assets/me.webp" alt="Vlad Morarescu" width="120" height="120" decoding="async"><div class="t">Vlad Morarescu<span>Work</span></div></a>
+    <div class="actions"><a class="pill" href="../">← All work</a><button class="pill primary" data-email>Email</button></div>
+  </header>
+
+  <section class="hero split">
+    <div>
+      <span class="kicker">Branding · Grocery re-branding · 2023</span>
+      <div class="label"><span class="est">Locally sourced</span><h1>Ferma Maxian</h1><span class="est">Since day one</span></div>
+      <p class="lede">A meat-focused grocery brand built on <span class="olive">tradition</span>, <span class="olive">quality</span> and <span class="olive">authenticity</span>.</p>
+      <div class="meta"><span class="tagp">Wordmark</span><span class="tagp">Illustration</span><span class="tagp">Packaging</span><span class="tagp">Social media</span></div>
+    </div>
+    <div class="stage fill">
+      <img src="../assets/maxian/box.webp" alt="Ferma Maxian meat box packaging" width="1800" height="1350" fetchpriority="high" decoding="async" data-zoom>
+    </div>
+  </section>
+
+  <figure class="cover-slide rv">
+    <img src="../assets/maxian/cover.webp" alt="Ferma Maxian wordmark" width="1800" height="1013" decoding="async" data-zoom>
+  </figure>
+
+  <section class="sec" style="border-top:0">
+    <div class="rv"><span class="kicker">Concept</span><h2 style="margin-top:14px">Craftsmanship you can see in every line.</h2>
+      <p>The identity combines vintage-inspired typography with detailed hand-drawn illustrations to reflect craftsmanship and trust.</p></div>
+    <div class="goals">
+      <div class="goal rv"><div class="num">I</div><h3>Vintage typography and hand-drawn illustration</h3><p>Livestock, farm scenes and product visuals build a rich storytelling system rooted in natural, locally sourced products.</p></div>
+      <div class="goal rv"><div class="num">II</div><h3>A deep red palette</h3><p>Carried across packaging, social media and promotions to give the brand a strong, classic presence.</p></div>
+      <div class="goal rv"><div class="num">III</div><h3>Tradition as a story</h3><p>A brand that tells a story of tradition and quality for people looking for authentic food.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="band logo rv">
+      <div><span class="kicker">Final logo</span><h2>A farmer, a ribbon and a name you can trust.</h2>
+        <p>The mark carries the hand-drawn engraving style into one badge that works on a label, a sign and a social post.</p></div>
+      <img src="../assets/maxian/aa.webp" alt="Ferma Maxian final logo" width="1800" height="1013" loading="lazy" decoding="async" data-zoom>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="rv"><span class="kicker">System</span><h2 style="margin-top:14px">Inspiration, illustration and wordmark.</h2></div>
+    <div class="slides">
+      <div class="slide rv"><img src="../assets/maxian/inspiration.webp" alt="Story examples" width="1800" height="1013" loading="lazy" decoding="async" data-zoom></div>
+      <div class="slide rv"><img src="../assets/maxian/ll.webp" alt="Promotional post" width="1800" height="1013" loading="lazy" decoding="async" data-zoom></div>
+      <div class="slide rv"><img src="../assets/maxian/zz.webp" alt="Illustrated product pattern" width="1800" height="1013" loading="lazy" decoding="async" data-zoom></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="side rv"><h2>On the shelf.</h2><span class="pillx">Packaging</span></div>
+    <div class="duo">
+      <div class="shot r43 bleed rv"><img src="../assets/maxian/pack-ribs.webp" alt="Pork ribs packaging" width="1800" height="1350" loading="lazy" decoding="async" data-zoom></div>
+      <div class="shot r43 bleed rv"><img src="../assets/maxian/pack-fillet.webp" alt="Fillet packaging" width="1800" height="1350" loading="lazy" decoding="async" data-zoom></div>
+      <div class="shot r43 bleed rv"><img src="../assets/maxian/sausage.webp" alt="Sausage packaging" width="1800" height="1350" loading="lazy" decoding="async" data-zoom></div>
+      <div class="shot r43 bleed fit rv"><img src="../assets/maxian/sausage-top.webp" alt="Sausage packaging, top view" width="1600" height="1829" loading="lazy" decoding="async" data-zoom></div>
+    </div>
+  </section>
+
+  <a class="next" href="echipo.html"><span><span class="kicker">Next project</span><div class="n">Echipo</div></span><span>→</span></a>
+  <footer class="foot"><span>© <span class="yr"></span> Vlad Morarescu</span><span><span id="clock"></span> in Chișinău</span></footer>
+</div>
+<script src="../site.js?v=6"></script>
+</body>
+</html>

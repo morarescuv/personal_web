@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgroData · Vlad Morarescu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=12">
+<style>
+  /* AgroData: fresh white, field green, rewards and points */
+  .project{--p-bg:#ffffff;--p-ink:#062b14;--p-muted:#55685b;--p-card:#f0f8f2;--p-accent:#1fa64a;--p-line:rgba(6,43,20,.1);
+    --stage:linear-gradient(160deg,#1c9a48,#34c86b);--shot:#f0f8f2;--shot-2:#e4f5e9;--tint:#dff3e6;--band:linear-gradient(160deg,#1c9a48,#34c86b);--band-ink:#fff}
+  .grad{background:linear-gradient(90deg,#03240f 0%,#0e7a35 50%,#2fd46b 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .points{display:inline-flex;align-items:center;gap:10px;font-size:14px;padding:8px 16px 8px 8px;border-radius:99px;background:linear-gradient(90deg,#1c9a48,#3ad777);color:#fff}
+  .points b{background:rgba(255,255,255,.22);border-radius:99px;padding:4px 10px}
+  .stage{aspect-ratio:1/1}
+  .stage > img{background:#fff;padding:12px;border-radius:18px;filter:drop-shadow(0 30px 40px rgba(3,36,15,.35))}
+  .stage .coin{position:absolute;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#fff;color:#1c9a48;font-size:14px;box-shadow:0 10px 24px -8px rgba(3,36,15,.4);animation:coin 4s ease-in-out infinite}
+  .stage .c1{left:8%;top:10%}
+  .stage .c2{right:9%;bottom:12%;animation-delay:-2s}
+  @keyframes coin{50%{transform:translateY(-10px) rotate(8deg)}}
+  .goal{position:relative}
+  .goal .tick{background:var(--p-accent);color:#fff}
+  .goals.four .goal:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:50%;transform:translate(50%,-50%);color:var(--p-accent);background:#fff;padding:2px;z-index:1}
+  .shot{border:1px solid var(--p-line)}
+  .short{background:#062b14;color:#eafaf0;border-radius:var(--r);padding:72px 32px;margin:40px 0 0}
+  .short .kicker{color:#7fd8a0}
+  .next{background:var(--p-card)}
+  @media (max-width:860px){.goals.four .goal::after{display:none}}
+</style>
+</head>
+<body class="project">
+<div class="wrap">
+  <header class="top">
+    <a class="id" href="../"><img class="mark avatar" src="../assets/me.webp" alt="Vlad Morarescu" width="120" height="120" decoding="async"><div class="t">Vlad Morarescu<span>Work</span></div></a>
+    <div class="actions"><a class="pill" href="../">← All work</a><button class="pill primary" data-email>Email</button></div>
+  </header>
+
+  <section class="hero split">
+    <div>
+      <span class="kicker">AgriTech platform · Farm data platform · 2024</span>
+      <h1 class="grad">AgroData</h1>
+      <p class="lede">A digital agriculture platform that helps farmers collect, manage and share accurate farm data.</p>
+      <div class="meta"><span class="points"><b>455</b> points earned this week</span><span class="tagp">GigaHack Deep Tech 2025</span></div>
+    </div>
+    <div class="stage wide">
+      <span class="coin c1" aria-hidden="true">+25</span>
+      <span class="coin c2" aria-hidden="true">+10</span>
+      <img src="../assets/agrodata/general-presentation.webp" alt="AgroData app screens" width="1800" height="1013" fetchpriority="high" decoding="async" data-zoom>
+    </div>
+  </section>
+
+  <figure class="cover-slide rv">
+    <img src="../assets/agrodata/freemium-app.webp" alt="Freemium app for farmers with prizes" width="1800" height="1013" decoding="async" data-zoom>
+  </figure>
+
+  <section class="sec" style="border-top:0">
+    <div class="rv"><span class="kicker">The loop</span><h2 style="margin-top:14px">Turning farm data into rewards, opportunities and stronger public insight.</h2></div>
+    <div class="goals four">
+      <div class="goal rv"><span class="tick">01</span><h3>Farmer logs data</h3></div>
+      <div class="goal rv"><span class="tick">02</span><h3>Earns points and rewards</h3></div>
+      <div class="goal rv"><span class="tick">03</span><h3>Institutions get accurate insight</h3></div>
+      <div class="goal rv"><span class="tick">04</span><h3>More grants reach farmers</h3></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="band text rv">
+      <div><span class="kicker">Problem</span><h2>Agricultural data is often incomplete, outdated, or collected by hand.</h2>
+        <p>This makes it hard for farmers to access support, and for the government to understand the sector's real needs.</p></div>
+      <div><span class="kicker">Solution</span><h2>Data collection that is simple, motivating and useful.</h2>
+        <p>Intuitive onboarding, simple data input, gamification, incentives, rewards and access to opportunities keep farmers' information accurate and up to date.</p></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="rv"><span class="kicker">Demo</span><h2 style="margin-top:14px">Walkthrough.</h2></div>
+    <div class="video rv" style="margin-top:32px"><button class="yt" data-yt="ulXUDFvwu4g" data-title="AgroData demo" aria-label="Play AgroData demo video"><img src="https://i.ytimg.com/vi/ulXUDFvwu4g/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span></button></div>
+  </section>
+
+  <section class="sec">
+    <div class="rv"><span class="kicker">From the pitch</span><h2 style="margin-top:14px">Why it works.</h2></div>
+    <div class="slides">
+      <div class="slide rv"><img src="../assets/agrodata/financing-statistic.webp" alt="About 75% of farmers say they need access to financing or grants" width="1800" height="1013" loading="lazy" decoding="async" data-zoom></div>
+      <div class="slide rv"><img src="../assets/agrodata/why-us.webp" alt="Why AgroData: fast registration, easy input, fun rewards, farmer hub, marketplace" width="1800" height="1013" loading="lazy" decoding="async" data-zoom></div>
+      <div class="slide rv"><img src="../assets/agrodata/general-presentation.webp" alt="AgroData app screens" width="1800" height="1013" loading="lazy" decoding="async" data-zoom></div>
+    </div>
+  </section>
+
+  <section class="short rv">
+    <span class="kicker">In short</span>
+    <h2>AgroData helps farmers turn farm data into rewards and opportunities, and helps the government collect the insight it needs to bring more funding to agriculture.</h2>
+  </section>
+
+  <a class="next" href="logo-folio.html"><span><span class="kicker">Next project</span><div class="n">Logo Folio</div></span><span>→</span></a>
+  <footer class="foot"><span>© <span class="yr"></span> Vlad Morarescu</span><span><span id="clock"></span> in Chișinău</span></footer>
+</div>
+<script src="../site.js?v=6"></script>
+</body>
+</html>
