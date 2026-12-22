@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=12">
+<link rel="stylesheet" href="../style.css?v=14">
 <style>
   /* Echipo: warm paper, friendly blue, pastel faces, rounded phone screens */
   .project{--p-bg:#f6f4ef;--p-ink:#1d2340;--p-muted:#646a82;--p-card:#ffffff;--p-accent:#3d5cc4;--p-line:rgba(29,35,64,.1);--r:28px}
@@ -61,7 +61,7 @@
   .shot img{width:auto;max-height:100%;height:100%;object-fit:contain;transition:transform .9s var(--ease)}
   .feat:hover .shot img{transform:translateY(-6px) rotate(-1deg)}
   .feat .num{font-size:13px;color:var(--p-accent);letter-spacing:1px}
-  .feat h3{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.035em;line-height:1.05;margin:12px 0}
+  .feat h3{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.035em;line-height:1.05;margin:0 0 12px}
   .feat p{font-size:18px;line-height:1.6;color:var(--p-muted);max-width:460px}
 
   .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
@@ -117,7 +117,7 @@
   </figure>
 
   <section class="sec" style="border-top:0">
-    <div class="rv"><span class="kicker">Our goals</span><h2 style="margin-top:14px">Three things every event needs on the day.</h2></div>
+    <div class="rv"><h2>Three things every event needs on the day.</h2></div>
     <div class="goals" style="margin-top:32px">
       <div class="goal rv"><span class="tick"><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg></span><h3>Volunteers manageable in one app</h3></div>
       <div class="goal rv"><span class="tick"><svg viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9"/></svg></span><h3>Open shifts filled with the right people</h3></div>
@@ -126,14 +126,13 @@
   </section>
 
   <section class="sec">
-    <div class="rv"><span class="kicker">Demo</span><h2 style="margin-top:14px">See it running.</h2></div>
+    <div class="rv"><h2>See it running.</h2></div>
     <div class="video rv" style="margin-top:32px"><button class="yt" data-yt="5s7Gsecw1IQ" data-title="Echipo demo" aria-label="Play Echipo demo video"><img src="https://i.ytimg.com/vi/5s7Gsecw1IQ/hqdefault.jpg" alt="" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span></button></div>
   </section>
 
   <section class="sec">
     <div class="sol rv">
       <div>
-        <span class="kicker">Our solution</span>
         <h2>One app, two sides: volunteers and organizers.</h2>
         <p>A quick sign-in drops each person into the view they need. Volunteers see their shift. Organizers see the whole event.</p>
       </div>
@@ -147,22 +146,22 @@
 
     <div class="feat rv">
       <div class="shot"><img src="../assets/echipo/calendar.webp" alt="Calendar with open spots per post" width="794" height="1600" loading="lazy" data-zoom></div>
-      <div><span class="num">01</span><h3>Register for a spot</h3><p>An appointment calendar shows every post and its open spots, so volunteers pick the shift that fits them.</p></div>
+      <div><h3>Register for a spot</h3><p>An appointment calendar shows every post and its open spots, so volunteers pick the shift that fits them.</p></div>
     </div>
 
     <div class="feat flip rv">
       <div class="shot mint"><img src="../assets/echipo/check-in.webp" alt="QR check-in screen" width="397" height="800" loading="lazy" data-zoom></div>
-      <div><span class="num">02</span><h3>Check in by QR code</h3><p>Self check-in without organizers: scan the code at the post and you're marked as here.</p></div>
+      <div><h3>Check in by QR code</h3><p>Self check-in without organizers: scan the code at the post and you're marked as here.</p></div>
     </div>
 
     <div class="feat rv">
       <div class="shot warm"><img src="../assets/echipo/leaderboard.webp" alt="Team leaderboard" width="397" height="800" loading="lazy" data-zoom></div>
-      <div><span class="num">03</span><h3>Gamification</h3><p>A team leaderboard with points and hours, a way to keep volunteers engaged.</p></div>
+      <div><h3>Gamification</h3><p>A team leaderboard with points and hours, a way to keep volunteers engaged.</p></div>
     </div>
 
     <div class="feat flip rv">
       <div class="shot"><img src="../assets/echipo/badges.webp" alt="Badges screen" width="397" height="800" loading="lazy" data-zoom></div>
-      <div><span class="num">04</span><h3>Badges</h3><p>First Mission, Team Player, Early Bird, All-Rounder: small rewards that bring people back to the next event.</p></div>
+      <div><h3>Badges</h3><p>First Mission, Team Player, Early Bird, All-Rounder: small rewards that bring people back to the next event.</p></div>
     </div>
   </section>
 
@@ -171,22 +170,22 @@
 
     <div class="feat rv">
       <div class="shot ink"><img src="../assets/echipo/csv-import.webp" alt="CSV import screen" width="397" height="800" loading="lazy" data-zoom></div>
-      <div><span class="num">05</span><h3>Import CSV files</h3><p>Add lists of volunteers easily, from Google Forms, Sheets or Excel, and filter them automatically.</p></div>
+      <div><h3>Import CSV files</h3><p>Add lists of volunteers easily, from Google Forms, Sheets or Excel, and filter them automatically.</p></div>
     </div>
 
     <div class="feat flip rv">
       <div class="shot"><img src="../assets/echipo/dashboard.webp" alt="Organizer dashboard" width="397" height="800" loading="lazy" data-zoom></div>
-      <div><span class="num">06</span><h3>Dashboard</h3><p>Manage your event in the best way: who's here, who's late, and which posts are still missing people.</p></div>
+      <div><h3>Dashboard</h3><p>Manage your event in the best way: who's here, who's late, and which posts are still missing people.</p></div>
     </div>
 
     <div class="duo">
       <div class="rv">
         <div class="shot mint"><img src="../assets/echipo/post-status.webp" alt="Post status with check-in code" width="397" height="800" loading="lazy" data-zoom></div>
-        <div style="margin-top:18px"><span class="num" style="font-size:13px;color:var(--p-accent)">07</span><h3 style="font-size:24px;letter-spacing:-.5px;margin:8px 0">Check posts status</h3><p style="color:var(--p-muted);line-height:1.6">See each post's shifts, check-in code and who has arrived.</p></div>
+        <div style="margin-top:18px"><h3 style="font-size:24px;letter-spacing:-.5px;margin:0 0 8px">Check posts status</h3><p style="color:var(--p-muted);line-height:1.6">See each post's shifts, check-in code and who has arrived.</p></div>
       </div>
       <div class="rv">
         <div class="shot warm"><img src="../assets/echipo/history.webp" alt="History log of changes" width="397" height="800" loading="lazy" data-zoom></div>
-        <div style="margin-top:18px"><span class="num" style="font-size:13px;color:var(--p-accent)">08</span><h3 style="font-size:24px;letter-spacing:-.5px;margin:8px 0">Logs and all the changes</h3><p style="color:var(--p-muted);line-height:1.6">Every assignment and check-in, searchable by person, post or action.</p></div>
+        <div style="margin-top:18px"><h3 style="font-size:24px;letter-spacing:-.5px;margin:0 0 8px">Logs and all the changes</h3><p style="color:var(--p-muted);line-height:1.6">Every assignment and check-in, searchable by person, post or action.</p></div>
       </div>
     </div>
 
@@ -194,7 +193,6 @@
   </section>
 
   <section class="short rv">
-    <span class="kicker">In short</span>
     <h2>From a messy sign-up list to <span class="blue">every post covered.</span></h2>
     <div class="faces" style="justify-content:center" aria-hidden="true">
       <img src="../assets/echipo/face-house.webp" alt="" width="320" height="320" loading="lazy">

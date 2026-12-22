@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=12">
+<link rel="stylesheet" href="../style.css?v=14">
 <style>
   /* Amiabil: civic blue on a calm light page; the phones carry the colour */
   .project{--p-bg:#eef3fb;--p-ink:#0d1b33;--p-muted:#55657f;--p-card:#ffffff;--p-accent:#2f6fd6;--p-line:rgba(13,27,51,.1);
@@ -31,7 +31,7 @@
   .ps .kicker{display:inline-block;padding:5px 11px;border-radius:99px;font-size:11px}
   .ps .pb .kicker{background:#fde8e8;color:#c0392b}
   .ps .sl .kicker{background:rgba(255,255,255,.18);color:#fff}
-  .ps h2{font-size:clamp(26px,3vw,36px);letter-spacing:-.035em;line-height:1.1;margin-top:18px}
+  .ps h2{font-size:clamp(26px,3vw,36px);letter-spacing:-.035em;line-height:1.1}
   .ps p{margin-top:16px;line-height:1.65;color:var(--p-muted)}
   .ps .sl p{color:rgba(255,255,255,.82)}
   .flow{background:#fff;border:1px solid var(--p-line);border-radius:var(--r);padding:clamp(28px,4vw,48px);margin-top:32px}
@@ -56,7 +56,7 @@
   .evo{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,4vw,56px);align-items:center;background:#0d1b33;color:#eef3fb;border-radius:var(--r);padding:clamp(28px,5vw,56px);margin-top:96px}
   .evo .mono{width:clamp(110px,14vw,160px);aspect-ratio:1;border-radius:32px;display:grid;place-items:center;font-size:clamp(34px,4vw,46px);letter-spacing:-.04em;background:linear-gradient(150deg,#4f84d8,#2f5aa8);box-shadow:0 30px 60px -30px rgba(79,132,216,.8)}
   .evo .kicker{color:#8fb0ff}
-  .evo h2{margin-top:12px;font-size:clamp(28px,3.4vw,42px);letter-spacing:-.04em}
+  .evo h2{font-size:clamp(28px,3.4vw,42px);letter-spacing:-.04em}
   .evo p{color:#a9b6cc;line-height:1.65;margin-top:14px;max-width:560px}
   .evo .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
   .evo .chips span{font-size:13px;padding:7px 13px;border-radius:99px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:#eef3fb}
@@ -88,7 +88,7 @@
   </section>
 
   <section class="sec">
-    <div class="rv"><span class="kicker">Impact</span><h2 style="margin-top:14px">Who it helps.</h2></div>
+    <div class="rv"><h2>Who it helps.</h2></div>
     <div class="goals four">
       <div class="goal rv"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span class="who">Drivers</span><h3>Faster reporting, right at the scene</h3></div>
       <div class="goal rv"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="who">Insurers</span><h3>Cleaner, validated case data</h3></div>
@@ -99,16 +99,15 @@
 
   <section class="sec" style="padding-top:0">
     <div class="ps">
-      <div class="pb rv"><span class="kicker">Problem</span><h2>Minor accident reporting is still slow, stressful and bureaucratic.</h2>
+      <div class="pb rv"><h2>Minor accident reporting is still slow, stressful and bureaucratic.</h2>
         <p>Drivers may need police involvement, paper forms, repeated data entry and manual insurance communication. That means delays, mistakes and extra operational costs.</p></div>
-      <div class="sl rv"><span class="kicker">Solution</span><h2>A guided digital workflow, from accident to insurer.</h2>
+      <div class="sl rv"><h2>A guided digital workflow, from accident to insurer.</h2>
         <p>Instead of a long paper form and phone calls to insurers, both drivers are guided through a simple flow that collects and validates every required detail.</p></div>
     </div>
   </section>
 
   <section class="sec" style="padding-top:0">
     <div class="flow rv">
-      <span class="kicker">Flow</span>
       <h2 style="margin-top:14px"><span class="big">50+</span> required inputs turned into <span class="big">6</span> clear steps.</h2>
       <ol class="stepper">
         <li><span class="n">1</span><div class="t">Qualification check</div></li>
@@ -122,35 +121,34 @@
   </section>
 
   <section class="sec" style="padding-top:24px">
-    <div class="rv"><span class="kicker">Key screens</span><h2 style="margin-top:14px">Inside the flow.</h2></div>
+    <div class="rv"><h2>Inside the flow.</h2></div>
     <div class="chap">
-      <div class="lbl rv"><span>01</span><h3>Start together</h3></div>
+      <div class="lbl rv"><h3>Start together</h3></div>
       <figure class="render rv"><img src="../assets/amiabil/scenes/start.webp" alt="Lobby with a QR code and the join screen that scans it" width="2400" height="1350" loading="lazy" decoding="async" data-zoom></figure>
     </div>
     <div class="chap">
-      <div class="lbl rv"><span>02</span><h3>Describe what happened</h3></div>
+      <div class="lbl rv"><h3>Describe what happened</h3></div>
       <figure class="render rv"><img src="../assets/amiabil/scenes/report.webp" alt="Accident question and damage location screens" width="2400" height="1350" loading="lazy" decoding="async" data-zoom></figure>
     </div>
     <div class="chap">
-      <div class="lbl rv"><span>03</span><h3>Pay out and sign</h3></div>
+      <div class="lbl rv"><h3>Pay out and sign</h3></div>
       <figure class="render rv"><img src="../assets/amiabil/scenes/finish.webp" alt="Payment details and signature screens" width="2400" height="1350" loading="lazy" decoding="async" data-zoom></figure>
     </div>
   </section>
 
   <section class="sec" style="padding-top:24px">
-    <div class="rv"><span class="kicker">Demo</span><h2 style="margin-top:14px">See it running.</h2></div>
+    <div class="rv"><h2>See it running.</h2></div>
     <div class="video rv" style="margin-top:32px"><button class="yt" data-yt="RQE6iS958zM" data-title="Amiabil.md demo" aria-label="Play Amiabil.md demo video"><img src="../assets/amiabil/scenes/video.webp" alt="" width="2400" height="1350" loading="lazy" decoding="async"><span class="play" aria-hidden="true"></span></button></div>
   </section>
 
   <section class="evo rv">
     <div class="mono" aria-hidden="true">EVO</div>
-    <div><span class="kicker">With EVO</span><h2>Paperless and legally reliable.</h2>
+    <div><h2>Paperless and legally reliable.</h2>
       <p>With future integration into EVO, Amiabil can use digital identity, verified documents and automated data exchange to make the process fully paperless and legally reliable.</p>
       <div class="chips"><span>Digital identity</span><span>Verified documents</span><span>Automated data exchange</span></div></div>
   </section>
 
   <section class="short rv">
-    <span class="kicker">In short</span>
     <h2>It turns minor accident reporting from a confusing paper procedure into a fast, guided, digital insurance workflow.</h2>
   </section>
 
